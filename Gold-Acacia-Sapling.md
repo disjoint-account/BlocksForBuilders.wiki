@@ -1,0 +1,1 @@
+Drops from Gold Acacia trees, which spawn rarely in Savannah biomes.
