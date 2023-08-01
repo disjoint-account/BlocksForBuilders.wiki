@@ -1,0 +1,1 @@
+Crafted by placing two Nether Brick items and two Black Dyes in a 2x2 formation, like substituting the Nether Wart for Black Dye in the Red Nether Bricks recipe.
