@@ -1,1 +1,1 @@
-Crafted by sandiwching 3 Books between 6 of the Wooden Planks of your choice, just like the regular Bookshelf recipe.
+Crafted by sandwiching 3 Books between 6 of the Wooden Planks of your choice, just like the regular Bookshelf recipe.
