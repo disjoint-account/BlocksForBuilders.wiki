@@ -1,0 +1,1 @@
+Drops from Red Oak trees, which spawn rarely in Forest biomes.
