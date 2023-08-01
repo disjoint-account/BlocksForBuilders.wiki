@@ -1,0 +1,1 @@
+Crafted by surrounding a Lantern with 8 pieces of paper.
