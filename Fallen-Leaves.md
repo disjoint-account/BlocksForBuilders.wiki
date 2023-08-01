@@ -1,0 +1,1 @@
+Crafted by placing two of the relevant leaf type side-by-side horizontally. Must be placed on a full topside block.
